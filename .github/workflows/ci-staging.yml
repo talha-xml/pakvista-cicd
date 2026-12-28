@@ -1,6 +1,9 @@
 # Workflow maintained by Faizan
 name: CI Staging
 on:
+  push:
+    branches:
+      - staging
   pull_request:
     branches:
       - staging

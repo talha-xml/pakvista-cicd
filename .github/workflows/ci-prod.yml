@@ -1,6 +1,9 @@
 # workflow is done by Iman
 name: CI Production
 on:
+  push:
+    branches:
+      - main
   pull_request:
     branches:
       - main
