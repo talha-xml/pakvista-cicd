@@ -1,54 +1,288 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lahore - PakVista</title>
-  <link rel="stylesheet" href="style.css">
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lahore — PakVista</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="index.html" class="brand" aria-label="PakVista Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 19L9.5 7L14 14L17 10L21 19H3Z"></path>
+            </svg>
+          </span>
+          <span>Pak<span class="brand-accent">Vista</span></span>
+        </a>
 
-<body>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
 
-  <header>
-    <h1>PakVista</h1>
+        <nav class="nav-bar" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li class="dropdown">
+              <button type="button" class="nav-link dropdown-trigger active" aria-haspopup="true">
+                <span>Places</span>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <ul class="dropdown-menu" aria-label="Destinations menu">
+                <li>
+                  <a href="lahore.html" class="dropdown-item active">
+                    <span class="dropdown-item-title">Lahore</span>
+                    <span class="dropdown-item-sub">City of Gardens &amp; Mughal Heritage</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="hunza.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Hunza Valley</span>
+                    <span class="dropdown-item-sub">Turquoise Lakes &amp; Karakoram Peaks</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="karachi.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Karachi</span>
+                    <span class="dropdown-item-sub">City of Lights &amp; Arabian Sea Coast</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="swat.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Swat</span>
+                    <span class="dropdown-item-sub">Switzerland of Pakistan</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-    <nav class="nav-bar">
-      <a href="index.html">Home</a>
-      <a href="lahore.html">Lahore</a>
-      <a href="hunza.html">Hunza</a>
-      <a href="karachi.html">Karachi</a>
-      <a href="swat.html">Swat</a>
-    </nav>
-  </header>
+    <main>
+      <section class="hero hero-lahore">
+        <div class="container hero-content">
+          <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Places</span>
+            <span>/</span>
+            <span>Lahore</span>
+          </div>
+          <span class="eyebrow">Punjab &middot; City of Gardens</span>
+          <h1>Lahore</h1>
+          <p class="hero-lead">
+            The cultural capital of Pakistan, famous for its grand Mughal architecture, bustling
+            food streets, historic terraced gardens, and warm Punjabi hospitality.
+          </p>
+        </div>
+      </section>
 
-  <main>
-    <section class="hero">
-      <h2>Lahore</h2>
+      <section class="section">
+        <div class="container">
+          <div class="overview-grid">
+            <div class="overview-text">
+              <span class="eyebrow eyebrow-dark">Destination Overview</span>
+              <h2>Where History Lives on Every Street</h2>
+              <p>
+                Lahore is the cultural heart of Pakistan, celebrated for centuries of poetry, art,
+                architecture, and cuisine. Its Walled City preserves monumental red-sandstone
+                courtyards, intricately inlaid palaces, and bustling traditional bazaars.
+              </p>
+              <p>
+                From sunrise views of Badshahi Mosque to lantern-lit dinners overlooking the
+                fortress walls at Food Street, Lahore blends living heritage with an energetic
+                modern spirit.
+              </p>
+            </div>
+            <aside class="author-card">
+              <h3>Page Guide &amp; Details</h3>
+              <div class="author-badge">
+                <div class="author-avatar">DM</div>
+                <div>
+                  <div class="author-name">Daniyal (M1)</div>
+                  <div class="author-role">Developer &middot; Lahore Module</div>
+                </div>
+              </div>
+              <ul class="info-list">
+                <li><strong>Region</strong><span>Punjab, Pakistan</span></li>
+                <li><strong>Known As</strong><span>City of Gardens</span></li>
+                <li><strong>Best Season</strong><span>October &ndash; March</span></li>
+                <li><strong>Top Heritage</strong><span>Mughal Architecture</span></li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
 
-      <p>
-        Lahore is the cultural capital of Pakistan, famous for its
-        historical architecture, food streets, gardens, and Mughal heritage.
-      </p>
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow-dark">Must-See Landmarks</span>
+            <h2>Popular Attractions in Lahore</h2>
+            <p>Explore the architectural masterpieces, gardens, and flavors that define Lahore.</p>
+          </div>
 
-      <h2>Popular Attractions</h2>
+          <div class="attractions-grid">
+            <article class="attraction-card">
+              <div class="card-media">
+                <img src="Assets/Lahore/badshahi%20masjid.jpg" alt="Badshahi Mosque in Lahore" />
+                <span class="card-badge">Heritage</span>
+              </div>
+              <div class="attraction-body">
+                <h3>Badshahi Mosque</h3>
+                <p>
+                  One of the largest and most iconic Mughal mosques in the world, crowned by
+                  sweeping marble domes and striking red sandstone arches.
+                </p>
+              </div>
+            </article>
 
-      <ul>
-        <li>Badshahi Mosque</li>
-        <li>Lahore Fort</li>
-        <li>Minar-e-Pakistan</li>
-        <li>Shalimar Gardens</li>
-        <li>Food Street</li>
-      </ul>
+            <article class="attraction-card">
+              <div class="card-media">
+                <img src="Assets/Lahore/lahore%20fort.jpg" alt="Lahore Fort (Shahi Qila)" />
+                <span class="card-badge">UNESCO Site</span>
+              </div>
+              <div class="attraction-body">
+                <h3>Lahore Fort</h3>
+                <p>
+                  Known locally as Shahi Qila, this grand citadel showcases centuries of royal
+                  architecture, mirrored halls, and ornate gateways.
+                </p>
+              </div>
+            </article>
 
-      <p>
-        Developed by Daniyal (M1)
-      </p>
-    </section>
-  </main>
+            <article class="attraction-card">
+              <div class="card-media">
+                <img src="Assets/Lahore/shalimar%20gardens.jpg" alt="Shalimar Gardens in Lahore" />
+                <span class="card-badge">Gardens</span>
+              </div>
+              <div class="attraction-body">
+                <h3>Shalimar Gardens</h3>
+                <p>
+                  A Persian-inspired terraced Mughal garden featuring marble pavilions, shimmering
+                  fountains, and tranquil shaded walkways.
+                </p>
+              </div>
+            </article>
 
-  <footer>
-    <p>PakVista © 2026</p>
-  </footer>
+            <article class="attraction-card">
+              <div class="card-media">
+                <img src="Assets/Lahore/food%20street%20lahore.jpg" alt="Fort Road Food Street in Lahore" />
+                <span class="card-badge">Culinary</span>
+              </div>
+              <div class="attraction-body">
+                <h3>Food Street</h3>
+                <p>
+                  Restored historic havelis and rooftop restaurants serving iconic Lahori dishes
+                  with unforgettable illuminated views of Badshahi Mosque.
+                </p>
+              </div>
+            </article>
 
-</body>
+            <article class="attraction-card attraction-card-highlight">
+              <div>
+                <span class="pill pill-gold">National Monument</span>
+                <h3>Minar-e-Pakistan</h3>
+                <p>
+                  Standing tall inside Greater Iqbal Park, this iconic tower commemorates the
+                  1940 Lahore Resolution and symbolizes Pakistan's independence and unity.
+                </p>
+              </div>
+              <span class="card-meta" style="color: rgb(244 247 245 / 78%);">Greater Iqbal Park, Lahore</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow-dark">Continue Exploring</span>
+            <h2>More Destinations</h2>
+          </div>
+          <div class="more-grid">
+            <a href="hunza.html" class="mini-dest-card">
+              <div class="card-media">
+                <img src="Assets/Hunza/hunza%20vally.jpg" alt="Hunza Valley" />
+              </div>
+              <div class="mini-dest-body">
+                <h3>Hunza Valley</h3>
+                <p>Turquoise lakes &amp; Karakoram peaks</p>
+              </div>
+            </a>
+            <a href="karachi.html" class="mini-dest-card">
+              <div class="card-media">
+                <img src="Assets/Karachi/karachi.jpg" alt="Karachi" />
+              </div>
+              <div class="mini-dest-body">
+                <h3>Karachi</h3>
+                <p>City of Lights &amp; Arabian Sea coast</p>
+              </div>
+            </a>
+            <a href="swat.html" class="mini-dest-card">
+              <div class="card-media">
+                <img src="Assets/Swat/swat.jpg" alt="Swat Valley" />
+              </div>
+              <div class="mini-dest-body">
+                <h3>Swat Valley</h3>
+                <p>Switzerland of Pakistan</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="footer-brand-name">Pak<span class="brand-accent">Vista</span></span>
+            <p>
+              Showcasing Pakistan's most iconic destinations through a containerized, pure HTML5
+              &amp; CSS3 static web application powered by automated CI/CD.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Project</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Places</h4>
+            <ul>
+              <li><a href="lahore.html">Lahore</a></li>
+              <li><a href="hunza.html">Hunza Valley</a></li>
+              <li><a href="karachi.html">Karachi</a></li>
+              <li><a href="swat.html">Swat Valley</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Tech Stack</h4>
+            <ul>
+              <li><a href="about.html#architecture">GitFlow &amp; CI/CD</a></li>
+              <li><a href="about.html#stack">Docker &amp; Nginx Alpine</a></li>
+              <li><a href="about.html#team">Meet the Team</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>PakVista &copy; 2026 &mdash; Spring Term DevOps Project</span>
+          <span>Pure HTML5 &amp; CSS3 &middot; Containerized on Render</span>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

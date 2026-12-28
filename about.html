@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — PakVista</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="index.html" class="brand" aria-label="PakVista Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 19L9.5 7L14 14L17 10L21 19H3Z"></path>
+            </svg>
+          </span>
+          <span>Pak<span class="brand-accent">Vista</span></span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav-bar" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li class="dropdown">
+              <button type="button" class="nav-link dropdown-trigger" aria-haspopup="true">
+                <span>Places</span>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <ul class="dropdown-menu" aria-label="Destinations menu">
+                <li>
+                  <a href="lahore.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Lahore</span>
+                    <span class="dropdown-item-sub">City of Gardens &amp; Mughal Heritage</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="hunza.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Hunza Valley</span>
+                    <span class="dropdown-item-sub">Turquoise Lakes &amp; Karakoram Peaks</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="karachi.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Karachi</span>
+                    <span class="dropdown-item-sub">City of Lights &amp; Arabian Sea Coast</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="swat.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Swat</span>
+                    <span class="dropdown-item-sub">Switzerland of Pakistan</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="about.html" class="nav-link active">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-about">
+        <div class="container hero-content">
+          <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>About</span>
+          </div>
+          <span class="eyebrow">DevOps Term Project &middot; Spring 2026</span>
+          <h1>About PakVista</h1>
+          <p class="hero-lead">
+            A containerized static tourism web application built strictly with HTML5 and CSS3,
+            demonstrating a complete production-grade CI/CD pipeline across Development, Staging,
+            and Production environments.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="about-split">
+            <div class="overview-text">
+              <span class="eyebrow eyebrow-dark">Project Overview</span>
+              <h2>Combining Pakistan Tourism with Modern DevOps</h2>
+              <p>
+                PakVista highlights some of Pakistan's most celebrated tourist destinations —
+                Lahore, Hunza Valley, Karachi, and Swat Valley — through a clean, responsive,
+                zero-JavaScript static website.
+              </p>
+              <p>
+                Beyond visual presentation, the core engineering focus of PakVista is implementing
+                an automated software delivery lifecycle: GitFlow branching, Pull Request
+                approvals, automated HTML/CSS linting, Docker containerization with Nginx Alpine,
+                versioned image publishing to Docker Hub, and automated deployments to Render.
+              </p>
+              <ul class="objectives-list">
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Build a responsive static tourism site strictly with <strong>HTML5 &amp; CSS3</strong> (no JavaScript).</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Containerize the application using a lightweight <strong>Docker + Nginx Alpine</strong> image.</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Enforce a <strong>GitFlow branching strategy</strong> with protected branches and PR reviews.</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">&#10003;</span>
+                  <span>Automate CI linting, builds, Docker Hub publishing, and <strong>Render</strong> deployments.</span>
+                </li>
+              </ul>
+            </div>
+
+            <aside class="author-card">
+              <h3>Quick Repository Facts</h3>
+              <ul class="info-list">
+                <li><strong>Project Name</strong><span>PakVista</span></li>
+                <li><strong>Frontend Stack</strong><span>HTML5 &amp; CSS3</span></li>
+                <li><strong>JavaScript Used</strong><span>None (Pure CSS)</span></li>
+                <li><strong>Web Server</strong><span>Nginx Alpine</span></li>
+                <li><strong>CI/CD Engine</strong><span>GitHub Actions</span></li>
+                <li><strong>Registry</strong><span>Docker Hub</span></li>
+                <li><strong>Hosting</strong><span>Render</span></li>
+                <li><strong>Team Size</strong><span>5 Engineers</span></li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="architecture" class="section section-alt">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="eyebrow eyebrow-dark">Workflow &amp; Environments</span>
+            <h2>GitFlow &amp; CI/CD Architecture</h2>
+            <p>
+              Code progresses through isolated environments with automated checks and Docker
+              image tagging before ever reaching production.
+            </p>
+          </div>
+
+          <div class="pipeline-flow" aria-label="GitFlow promotion pipeline">
+            <div class="pipeline-step">
+              <code>feature/*</code>
+              <p>Individual destination pages &amp; feature work</p>
+            </div>
+            <span class="pipeline-arrow" aria-hidden="true">&rarr;</span>
+            <div class="pipeline-step">
+              <code>develop</code>
+              <p>Integration, CI checks &amp; Dev image</p>
+            </div>
+            <span class="pipeline-arrow" aria-hidden="true">&rarr;</span>
+            <div class="pipeline-step">
+              <code>staging</code>
+              <p>Pre-release validation &amp; Staging image</p>
+            </div>
+            <span class="pipeline-arrow" aria-hidden="true">&rarr;</span>
+            <div class="pipeline-step pipeline-step-gold">
+              <code>main</code>
+              <p>Approved release &amp; Render Prod deploy</p>
+            </div>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Environment</th>
+                  <th>Branch</th>
+                  <th>Purpose</th>
+                  <th>Docker Tag</th>
+                  <th>Deployment</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Development</strong></td>
+                  <td><code>develop</code></td>
+                  <td>Active development &amp; team integration</td>
+                  <td><code>dev-latest</code> / SHA</td>
+                  <td><code>pakvista-dev</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Staging</strong></td>
+                  <td><code>staging</code></td>
+                  <td>Pre-release testing &amp; QA validation</td>
+                  <td><code>staging-latest</code> / SHA</td>
+                  <td><code>pakvista-staging</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Production</strong></td>
+                  <td><code>main</code></td>
+                  <td>Live public-facing application</td>
+                  <td><code>prod-latest</code> / SHA</td>
+                  <td><code>pakvista-prod</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="stack" class="section">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="eyebrow eyebrow-dark">Tooling &amp; Infrastructure</span>
+            <h2>Technology Stack</h2>
+            <p>
+              Every layer of PakVista is chosen for simplicity, reliability, and automated quality
+              assurance.
+            </p>
+          </div>
+
+          <div class="stack-grid">
+            <div class="stack-card">
+              <div class="stack-category">Frontend</div>
+              <h3>HTML5 &amp; CSS3</h3>
+              <p>Semantic markup, responsive CSS Grid/Flexbox, and pure CSS navigation dropdowns.</p>
+            </div>
+            <div class="stack-card">
+              <div class="stack-category">HTML Linting</div>
+              <h3>HTMLHint</h3>
+              <p>Automated checks for valid tag pairs and double-quoted attributes in CI.</p>
+            </div>
+            <div class="stack-card">
+              <div class="stack-category">CSS Linting</div>
+              <h3>Stylelint</h3>
+              <p>Enforces standard CSS conventions and prevents syntax or specificity regressions.</p>
+            </div>
+            <div class="stack-card">
+              <div class="stack-category">Build Tool</div>
+              <h3>Parcel</h3>
+              <p>Validates and bundles static site assets inside the automated CI pipeline.</p>
+            </div>
+            <div class="stack-card">
+              <div class="stack-category">Containerization</div>
+              <h3>Docker</h3>
+              <p>Packages the website and assets into reproducible, version-tagged images.</p>
+            </div>
+            <div class="stack-card">
+              <div class="stack-category">Web Server</div>
+              <h3>Nginx Alpine</h3>
+              <p>Serves static HTML, CSS, and media efficiently with a minimal footprint.</p>
+            </div>
+            <div class="stack-card">
+              <div class="stack-category">Automation</div>
+              <h3>GitHub Actions</h3>
+              <p>Runs dedicated CI and CD workflows for develop, staging, and main branches.</p>
+            </div>
+            <div class="stack-card">
+              <div class="stack-category">Cloud Hosting</div>
+              <h3>Docker Hub &amp; Render</h3>
+              <p>Stores tagged container images and triggers zero-touch live deployments.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="team" class="section section-alt">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="eyebrow eyebrow-dark">Collaboration</span>
+            <h2>Meet the Engineering Team</h2>
+            <p>
+              Developed collaboratively by a five-person team following Pull Request reviews,
+              branch protection rules, and shared design standards.
+            </p>
+          </div>
+
+          <div class="team-grid">
+            <article class="team-card team-card-lead">
+              <div class="team-avatar">TL</div>
+              <h3>Team Lead</h3>
+              <div class="team-role">DevOps &amp; Lead</div>
+              <p>Repository architecture, GitHub Actions CI/CD, Dockerfile, Home page, and shared CSS design system.</p>
+            </article>
+
+            <article class="team-card">
+              <div class="team-avatar">DM</div>
+              <h3>Daniyal (M1)</h3>
+              <div class="team-role">Lahore Page</div>
+              <p>Curated destination guide highlighting Mughal heritage, gardens, and Lahore Food Street.</p>
+            </article>
+
+            <article class="team-card">
+              <div class="team-avatar">FM</div>
+              <h3>Faizan (M2)</h3>
+              <div class="team-role">Hunza Page</div>
+              <p>Curated destination guide featuring Attabad Lake, Baltit Fort, Passu Cones, and Khunjerab Pass.</p>
+            </article>
+
+            <article class="team-card">
+              <div class="team-avatar">AM</div>
+              <h3>Afifa (M3)</h3>
+              <div class="team-role">Karachi Page</div>
+              <p>Curated destination guide showcasing Clifton Beach, Mazar-e-Quaid, Port Grand, and Mohatta Palace.</p>
+            </article>
+
+            <article class="team-card">
+              <div class="team-avatar">IM</div>
+              <h3>Iman (M4)</h3>
+              <div class="team-role">Swat Page</div>
+              <p>Curated destination guide covering Malam Jabba, Mingora, Kalam Valley, Mahodand Lake, and Ushu Forest.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <span class="eyebrow">Explore Pakistan</span>
+              <h2>Ready to Tour the Featured Destinations?</h2>
+              <p>
+                Jump back to the home page or browse Lahore, Hunza Valley, Karachi, and Swat
+                directly from the Places menu above.
+              </p>
+            </div>
+            <a href="index.html#destinations" class="btn btn-primary">Explore Places &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="footer-brand-name">Pak<span class="brand-accent">Vista</span></span>
+            <p>
+              Showcasing Pakistan's most iconic destinations through a containerized, pure HTML5
+              &amp; CSS3 static web application powered by automated CI/CD.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Project</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Places</h4>
+            <ul>
+              <li><a href="lahore.html">Lahore</a></li>
+              <li><a href="hunza.html">Hunza Valley</a></li>
+              <li><a href="karachi.html">Karachi</a></li>
+              <li><a href="swat.html">Swat Valley</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Tech Stack</h4>
+            <ul>
+              <li><a href="about.html#architecture">GitFlow &amp; CI/CD</a></li>
+              <li><a href="about.html#stack">Docker &amp; Nginx Alpine</a></li>
+              <li><a href="about.html#team">Meet the Team</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>PakVista &copy; 2026 &mdash; Spring Term DevOps Project</span>
+          <span>Pure HTML5 &amp; CSS3 &middot; Containerized on Render</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

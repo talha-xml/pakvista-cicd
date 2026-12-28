@@ -3,46 +3,320 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PakVista - Home Page</title>
+    <title>PakVista — Discover Pakistan's Iconic Destinations</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <h1>PakVista</h1>
-      <nav class="nav-bar">
-        <a href="index.html">Home</a>
-        <a href="lahore.html">Lahore</a>
-        <a href="hunza.html">Hunza</a>
-        <a href="karachi.html">Karachi</a>
-        <a href="swat.html">Swat</a>
-      </nav>
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="index.html" class="brand" aria-label="PakVista Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 19L9.5 7L14 14L17 10L21 19H3Z"></path>
+            </svg>
+          </span>
+          <span>Pak<span class="brand-accent">Vista</span></span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav-bar" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li class="dropdown">
+              <button type="button" class="nav-link dropdown-trigger" aria-haspopup="true">
+                <span>Places</span>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <ul class="dropdown-menu" aria-label="Destinations menu">
+                <li>
+                  <a href="lahore.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Lahore</span>
+                    <span class="dropdown-item-sub">City of Gardens &amp; Mughal Heritage</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="hunza.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Hunza Valley</span>
+                    <span class="dropdown-item-sub">Turquoise Lakes &amp; Karakoram Peaks</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="karachi.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Karachi</span>
+                    <span class="dropdown-item-sub">City of Lights &amp; Arabian Sea Coast</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="swat.html" class="dropdown-item">
+                    <span class="dropdown-item-title">Swat</span>
+                    <span class="dropdown-item-sub">Switzerland of Pakistan</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <section class="hero">
-        <h2>Welcome to Pakistan Tourism</h2>
-
-        <p>
-          Pakistan is home to breathtaking mountains, historic cities, vibrant culture, and
-          beautiful landscapes. PakVista highlights some of the country's most famous tourist
-          destinations.
-        </p>
+      <section class="hero hero-home">
+        <div class="container hero-content">
+          <span class="eyebrow">Discover Pakistan</span>
+          <h1>From Ancient Citadels to Snow-Capped Valleys</h1>
+          <p class="hero-lead">
+            Pakistan brings together breathtaking Karakoram peaks, centuries-old Mughal gardens,
+            lively coastal boulevards, and emerald alpine valleys. Explore four of its most iconic
+            destinations curated by the PakVista team.
+          </p>
+          <div class="hero-actions">
+            <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+            <a href="about.html" class="btn btn-outline-light">About PakVista</a>
+          </div>
+        </div>
       </section>
 
-      <section>
-        <h2>Explore Destinations</h2>
+      <section class="stats-strip" aria-label="Project highlights">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-value">4 Regions</span>
+              <span class="stat-label">Iconic Destinations Featured</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">20 Landmarks</span>
+              <span class="stat-label">Curated Cultural &amp; Natural Sites</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">HTML5 &amp; CSS3</span>
+              <span class="stat-label">Pure Static Craft, Zero JavaScript</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">CI/CD Ready</span>
+              <span class="stat-label">Docker, Nginx &amp; GitHub Actions</span>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <ul>
-          <li>Lahore – City of Gardens</li>
-          <li>Hunza Valley</li>
-          <li>Karachi – City of Lights</li>
-          <li>Swat – Switzerland of Pakistan</li>
-        </ul>
+      <section id="destinations" class="section">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="eyebrow eyebrow-dark">Curated Guides</span>
+            <h2>Explore Destinations</h2>
+            <p>
+              Step into the distinct landscapes, history, and hospitality that define Pakistan's
+              most celebrated cities and mountain valleys.
+            </p>
+          </div>
+
+          <div class="destinations-grid">
+            <article class="destination-card">
+              <div class="card-media">
+                <img src="Assets/Lahore/Lahore.png" alt="Historic Mughal architecture in Lahore" />
+                <span class="card-badge">Punjab</span>
+              </div>
+              <div class="card-body">
+                <h3>Lahore</h3>
+                <p class="card-tagline">City of Gardens</p>
+                <p class="card-text">
+                  The cultural heart of Pakistan, celebrated for its grand Mughal monuments,
+                  historic walled city, terraced gardens, and lively food streets.
+                </p>
+                <div class="card-footer">
+                  <span class="card-meta">5 Attractions · By Daniyal</span>
+                  <a href="lahore.html" class="card-link">Explore Lahore &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <div class="card-media">
+                <img src="Assets/Hunza/hunza%20vally.jpg" alt="Panoramic mountain view of Hunza Valley" />
+                <span class="card-badge">Gilgit-Baltistan</span>
+              </div>
+              <div class="card-body">
+                <h3>Hunza Valley</h3>
+                <p class="card-tagline">Jewel of the Karakoram</p>
+                <p class="card-text">
+                  A serene high-altitude valley famed for turquoise Attabad Lake, dramatic Passu
+                  Cones, centuries-old hilltop forts, and warm hospitality.
+                </p>
+                <div class="card-footer">
+                  <span class="card-meta">5 Attractions · By Faizan</span>
+                  <a href="hunza.html" class="card-link">Explore Hunza &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <div class="card-media">
+                <img src="Assets/Karachi/karachi.jpg" alt="Skyline and coastal scenery of Karachi" />
+                <span class="card-badge">Sindh</span>
+              </div>
+              <div class="card-body">
+                <h3>Karachi</h3>
+                <p class="card-tagline">City of Lights</p>
+                <p class="card-text">
+                  Pakistan's largest metropolis and financial hub, blending Arabian Sea breezes,
+                  heritage palaces, vibrant waterfront dining, and iconic landmarks.
+                </p>
+                <div class="card-footer">
+                  <span class="card-meta">5 Attractions · By Afifa</span>
+                  <a href="karachi.html" class="card-link">Explore Karachi &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <div class="card-media">
+                <img src="Assets/Swat/swat.jpg" alt="Lush green valleys and rivers of Swat" />
+                <span class="card-badge">Khyber Pakhtunkhwa</span>
+              </div>
+              <div class="card-body">
+                <h3>Swat Valley</h3>
+                <p class="card-tagline">Switzerland of Pakistan</p>
+                <p class="card-text">
+                  Blessed with pine forests, crystal-clear glacial lakes, scenic ski resorts, and
+                  inviting weather across every season of the year.
+                </p>
+                <div class="card-footer">
+                  <span class="card-meta">5 Attractions · By Iman</span>
+                  <a href="swat.html" class="card-link">Explore Swat &rarr;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="eyebrow eyebrow-dark">Travel Experiences</span>
+            <h2>Every Landscape in One Journey</h2>
+            <p>
+              Whether you seek architectural wonders, alpine adventure, or coastal energy,
+              Pakistan offers unforgettable contrasts.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l7-4 7 4v14"></path>
+                  <path d="M9 21v-6h6v6"></path>
+                </svg>
+              </div>
+              <h3>Heritage &amp; Architecture</h3>
+              <p>
+                Walk through Mughal fortresses, timeless mosques, hilltop palaces, and national
+                monuments that preserve centuries of artistry.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 20l6-11 4 6 3-4 5 9H3z"></path>
+                </svg>
+              </div>
+              <h3>Alpine Peaks &amp; Lakes</h3>
+              <p>
+                Witness towering jagged spires in Hunza, cedar forests in Swat, and mirror-like
+                high-altitude lakes framed by snow-capped summits.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M3.6 9h16.8"></path>
+                  <path d="M3.6 15h16.8"></path>
+                  <path d="M12 3a14 14 0 0 0 0 18"></path>
+                  <path d="M12 3a14 14 0 0 1 0 18"></path>
+                </svg>
+              </div>
+              <h3>Coastal &amp; Culinary Life</h3>
+              <p>
+                From Lahori food streets alive past midnight to Karachi's seaside promenades,
+                every destination rewards travelers with bold flavors.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <span class="eyebrow">DevOps Meets Design</span>
+              <h2>Engineered with a Production-Grade CI/CD Pipeline</h2>
+              <p>
+                PakVista is a five-person DevOps term project built with pure HTML5 and CSS3,
+                linted automatically, containerized with Docker &amp; Nginx Alpine, and shipped
+                through isolated Development, Staging, and Production environments.
+              </p>
+            </div>
+            <a href="about.html" class="btn btn-primary">Explore Architecture &rarr;</a>
+          </div>
+        </div>
       </section>
     </main>
 
-    <footer>
-      <p>PakVista © 2026</p>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="footer-brand-name">Pak<span class="brand-accent">Vista</span></span>
+            <p>
+              Showcasing Pakistan's most iconic destinations through a containerized, pure HTML5
+              &amp; CSS3 static web application powered by automated CI/CD.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Project</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Places</h4>
+            <ul>
+              <li><a href="lahore.html">Lahore</a></li>
+              <li><a href="hunza.html">Hunza Valley</a></li>
+              <li><a href="karachi.html">Karachi</a></li>
+              <li><a href="swat.html">Swat Valley</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Tech Stack</h4>
+            <ul>
+              <li><a href="about.html#architecture">GitFlow &amp; CI/CD</a></li>
+              <li><a href="about.html#stack">Docker &amp; Nginx Alpine</a></li>
+              <li><a href="about.html#team">Meet the Team</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>PakVista &copy; 2026 &mdash; Spring Term DevOps Project</span>
+          <span>Pure HTML5 &amp; CSS3 &middot; Containerized on Render</span>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
